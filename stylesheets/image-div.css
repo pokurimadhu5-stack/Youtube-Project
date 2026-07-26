@@ -1,0 +1,48 @@
+body{
+    margin:0px;
+    padding-top:30px;
+    padding-left: 70px;
+    padding-right: 0px;
+   
+
+}
+button {
+    background: none;      /* removes background */
+    border: none;          /* removes border */
+    border-radius: 0;      /* removes rounded corners */
+    padding: 0;            /* optional: removes extra space */
+    cursor: pointer;       
+}
+.search{
+    
+    height: 40px;
+    display: block;
+}
+
+
+.image{
+    width:100%;
+    border-radius: 5px;
+}
+
+
+.profile1{
+    width:70px;
+    border-radius: 100px;
+}
+
+.information{
+    margin-left: 5px;
+}
+
+.video-card{
+    width:100%;
+}
+.name{
+    color:grey;
+    margin-top:5px;
+}
+.views{
+    color:grey;
+    margin-top:5px;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combinator Selectors</title>
+
+    <style>
+        /* 1. Descendant Selector (space) */
+        div p {
+            color: blue;   /* property: color, value: blue */
+        }
+
+        /* 2. Child Selector (>) */
+        div > h2 {
+            color: red;    /* property: color, value: red */
+        }
+
+        /* 3. Adjacent Sibling Selector (+) */
+        h3 + p {
+            color: green;  /* property: color, value: green */
+        }
+
+        /* 4. General Sibling Selector (~) */
+        h4 ~ p {
+            color: purple; /* property: color, value: purple */
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div>
+        <h2>Child Selector Example</h2>
+        <p>Descendant Selector Example</p>
+    </div>
+
+    <h3>Adjacent Sibling Example</h3>
+    <p>This paragraph comes immediately after h3</p>
+    <p>This paragraph will NOT be selected</p>
+
+    <h4>General Sibling Example</h4>
+    <p>First paragraph after h4</p>
+    <p>Second paragraph after h4</p>
+
+</body>
+</html>

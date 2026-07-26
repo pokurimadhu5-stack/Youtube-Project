@@ -1,0 +1,44 @@
+.profile-info{
+    display: grid;
+    grid-template-columns: 70px 1fr;
+}
+.min{
+       display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; 
+    column-gap: 10px;
+    row-gap: 20px;
+       background-color:white;
+  padding-top: 20px;;
+    
+
+    
+}
+.flex-example{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position :fixed;
+    top:0;
+    left:0px;
+    right:0px;
+    height:60px;
+     background-color: white;
+     border-bottom-width: 2px;
+    border-bottom-style: solid;
+    border-bottom-color:rgb(239, 233, 233);
+    padding-top: 10px;
+   
+    
+    
+
+   
+}
+.side{
+    position: fixed;
+    left: 0;
+    bottom:0;
+    top:58px;
+    width:80px;
+    background-color:white;
+    
+}
